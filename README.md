@@ -2,6 +2,8 @@
 
 Official [SendRelay](https://sendrelay.com.ng) Vue bindings: show a delivery's status, the rider on a map and a live arrival time with one composable. Works in Nuxt.
 
+Using a coding agent? Point it at the [integration guide](https://docs.sendrelay.com.ng/agents/integrate.md).
+
 ```bash
 npm install @relay-sdk/vue
 ```
